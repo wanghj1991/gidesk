@@ -1,6 +1,6 @@
 [package]
 name = "git-desktop"
-version = "0.1.0"
+version = "1.0.0"
 description = "A lightweight Git desktop client inspired by IntelliJ IDEA"
 authors = ["you"]
 edition = "2024"
